@@ -1,0 +1,2 @@
+we tried, it was a mistake. even a genuine god on a chip could not overcome the pull down this harness adds to agentic coordination. pure friction-slop. 2/10 would not recommend.
+<img width="2232" height="1698" alt="7416" src="https://github.com/user-attachments/assets/18ad326c-f2a2-4214-b374-85aab3db9790" />
